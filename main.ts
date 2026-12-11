@@ -13,7 +13,10 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 
 const repoRoot = resolve(fileURLToPath(new URL('.', import.meta.url)));
-const outDir = resolve(process.argv[2] ?? '/output');
+// The grader runs with no argument, so /output is the default. A path
+// argument, or MAKEFUN_OUTPUT_DIR (the kit check's run command), exists
+// only for local runs.
+const outDir = resolve(process.argv[2] ?? process.env.MAKEFUN_OUTPUT_DIR ?? '/output');
 
 function copyTree(src, dest) {
   mkdirSync(dest, { recursive: true });
