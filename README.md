@@ -1,6 +1,11 @@
 # When the Mountain Calls: The ASCII Roguelike
 
-An original desktop browser roguelike drawn in ASCII. One adventurer (`@`)
+[![make.fun](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/ArwaniSuhud/mountain-roguelike-360c3890/rank.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/ArwaniSuhud/mountain-roguelike-360c3890/reward.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+
+An original desktop browser roguelike drawn in ASCII, built for the
+[make.fun bounty](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890). One adventurer (`@`)
 crosses a seeded mountain pass of nine connected regions, one keyboard turn
 at a time. Each seed sets exactly one quest — recover a relic, break a curse,
 or drive out a beast. A true clue (carved on a cairn) points the way, the gear
