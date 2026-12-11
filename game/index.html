@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS <span class="dim">— the ASCII roguelike</span></h1>
+  <div id="seed-line">SEED — · REGION — · TURN 0</div>
+  <div id="objective" class="objective">Press Enter to begin the climb.</div>
+</header>
+<main>
+  <section class="map-wrap">
+    <pre id="map" aria-label="Mountain pass map"></pre>
+    <div id="log" aria-label="Event log"></div>
+  </section>
+  <aside id="panel" aria-label="Status panel"></aside>
+</main>
+<footer>
+  <span>Move: arrows / WASD / HJKL · . wait · G get · U tonic · T throw · X shove · B bait · ? help · N new seed</span>
+  <span class="dim">Original ASCII art — no asset pack used. Built with plain JavaScript, no libraries.</span>
+</footer>
+<div id="title-screen" class="overlay">
+  <div class="card">
+    <h2>WHEN THE MOUNTAIN CALLS</h2>
+    <p class="tagline">Nine regions. One @. One quest. The pass changes behind you.</p>
+    <p id="title-quest"></p>
+    <p id="title-clue"></p>
+    <p id="title-seed" class="dim"></p>
+    <p>Move: arrows / WASD / HJKL &nbsp;·&nbsp; G pick up &nbsp;·&nbsp; U tonic &nbsp;·&nbsp; T throw a stone &nbsp;·&nbsp; X shove &nbsp;·&nbsp; B bait &nbsp;·&nbsp; . wait</p>
+    <p>Read every foe's intent before you act: a wolf about to LUNGE, an eagle about to DIVE, a troll winding up to SMASH. Strike, throw, shove, bait — or step aside.</p>
+    <p class="cta">Press ENTER to begin the climb.</p>
+  </div>
+</div>
+<div id="end-screen" class="overlay hidden">
+  <div class="card">
+    <h2 id="end-title">THE RUN ENDS</h2>
+    <div id="end-lines"></div>
+    <p class="cta">Press N for a new seed.</p>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
